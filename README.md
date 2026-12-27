@@ -1,92 +1,180 @@
-
 # Hi, I'm Vatsal Sadhu 👋
 
-### Business Analyst | Data Analyst | IT Support Professional
+### IT Support Professional | Infrastructure & Cybersecurity | Business Analytics
 
 📍 Launceston, Tasmania, Australia  
 🎓 Master of Business Analytics  
-💼 Open to BA, Data Analyst and IT Support opportunities  
-🌏 Open to relocation across Australia
+💼 Open to IT Support, Service Desk, ICT and Application Support opportunities  
+🌏 Open to relocation across Australia  
+✅ Unrestricted Australian work rights  
 
+[![Portfolio](https://img.shields.io/badge/Professional_Portfolio-008080?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vatsalsadhu10-maximus.github.io/vatsal-sadhu-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vatsalsadhu/)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vatsalsadhu10-maximus)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vatsalsadhu10-maximus)
 
 ---
-  
 
-## About Me
+## 👨‍💻 About Me
 
-I'm an IT support and business operations professional with a Master of Business Analytics and hands-on experience in technical troubleshooting, customer service, operational reporting and process improvement.
+I am a Launceston-based IT professional with hands-on experience in Level 1 and Level 2 technical support, desktop troubleshooting, device deployment and network connectivity.
 
-My experience spans IT help desk support, desktop troubleshooting, business operations and data analysis. I'm passionate about understanding business problems, analysing information and developing practical solutions that improve operational efficiency and customer outcomes.
+With a Master of Business Analytics, I combine technical problem-solving with analytical thinking to deliver practical technology solutions.
 
-I'm actively building a portfolio of projects across business analysis, data analytics and IT service delivery to demonstrate my technical capabilities, analytical thinking and commitment to continuous professional development.
+I am currently expanding my capabilities in IT infrastructure, cybersecurity, networking and web development through professional training and practical projects.
 
+My goal is to contribute to reliable, efficient and secure IT environments while continuously developing my technical expertise.
 
+---
 
+## 🛠️ Technical Skills
 
-## Technology Stack
+### IT Support & Service Delivery
+- Level 1 and Level 2 technical support
+- Windows 10/11 and macOS
+- Microsoft 365 and Active Directory
+- Hardware and software troubleshooting
+- Device imaging and deployment
+- Printer, Wi-Fi and network troubleshooting
+- Jira, Confluence and remote support tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-## Technical Skills
+### Infrastructure & Networking
+- TCP/IP, DNS and DHCP fundamentals
+- VLANs and Cisco Packet Tracer
+- Network troubleshooting
+- Endpoint management concepts
+- Microsoft Intune and SCCM fundamentals
 
-**Data Analytics**
-- Python (Pandas, NumPy, Matplotlib, Scikit-learn)
+### Cybersecurity
+- Security monitoring fundamentals
+- Enterprise security concepts
+- Threat and vulnerability management
+- Identity and access management concepts
+- Developing practical security operations skills
+
+### Web Development
+- HTML5
+- CSS3
+- JavaScript
+- Responsive website design
+- Browser-based application development
+- GitHub Pages
+
+### Business & Data Analytics
+- Python, Pandas and NumPy
 - SQL and Microsoft Excel
 - Power BI and Tableau
-- Data cleaning and exploratory data analysis
-- Customer segmentation and KPI reporting
-
-**IT Support**
-- Windows 10/11 and Microsoft 365 support
-- Hardware and software troubleshooting
-- Desktop and laptop configuration
-- Networking, Wi-Fi and printer troubleshooting
-- Active Directory fundamentals
-- Jira and service desk ticket management
-
-
-## Featured Project
-
-### Power BI — Customer Churn Analytics Dashboard
-
-![Power BI Telecom Dashboard](https://raw.githubusercontent.com/vatsalsadhu10-maximus/telecom-customer-segmentation/main/Telecom_Dashboard.png)
-
-**Project:** Telecommunications Customer Segmentation & Churn Analysis
-
-**Technologies:** Python | Pandas | Scikit-learn | Power BI
-
-**Business Objective:** Analyse customer behaviour, identify customer segments and support data-informed retention decisions.
-
-**Key Results:**
-- Analysed 7,043 customer records.
-- Identified four customer segments using K-Means.
-- Found the highest observed segment churn rate of 48.60%.
-- Developed an interactive Power BI dashboard to communicate findings.
-
-[View Full Project & Power BI Dashboard](https://github.com/vatsalsadhu10-maximus/telecom-customer-segmentation)
+- Scikit-learn and machine learning
+- Business requirements analysis
+- BPMN and process improvement
 
 ---
 
-## Projects in Development
+## 💼 Professional Experience
 
-- **Customer Churn Power BI Dashboard:** Interactive reporting and business insights.
-- **Business Process Improvement Case Study:** Process mapping, requirements documentation and proposed solutions.
-- **IT Service Desk Performance Analytics:** Ticket analysis, SLA reporting and service improvement recommendations.
+### V4 Services Group
+**Desktop Troubleshooting Technician**  
+May 2026 – Present
 
-## Education
+- Onsite hardware and software troubleshooting
+- Desktop, laptop and peripheral support
+- Network connectivity and router configuration
+- Device deployment and configuration
+- End-user technical assistance
+
+### Treta Infotech
+**IT Help Desk Officer**  
+January 2020 – August 2022
+
+- Level 1 and Level 2 technical support
+- Microsoft 365 and user account assistance
+- Desktop and application troubleshooting
+- Incident and service request management
+- Device configuration and remote technical support
+
+---
+
+## 🚀 Featured Projects
+
+### 01 | School IT Infrastructure & BYOL Simulation
+
+An independent educational simulation focused on school IT infrastructure, device onboarding, network design and technical support.
+
+**Technologies:** Cisco Packet Tracer, VLANs, DNS, DHCP and Windows.
+
+**Status:** In progress
+
+[Explore Project](https://github.com/vatsalsadhu10-maximus/school-byol-it-support-simulation)
+
+### 02 | Telecommunications Customer Segmentation & Churn Analysis
+
+A machine learning and business analytics project analysing customer behaviour and observed churn patterns.
+
+**Key outcomes:**
+- Analysed 7,043 customer records
+- Identified four customer segments
+- Identified a segment with 48.60% observed churn
+- Developed an interactive Power BI dashboard
+
+![Telecom Analytics Dashboard](https://raw.githubusercontent.com/vatsalsadhu10-maximus/telecom-customer-segmentation/main/Telecom_Dashboard.png)
+
+**Technologies:** Python, Pandas, Scikit-learn, K-Means and Power BI.
+
+**Status:** Completed
+
+[Explore Project](https://github.com/vatsalsadhu10-maximus/telecom-customer-segmentation)
+
+### 03 | Business Process Improvement
+
+A business analysis case study demonstrating requirements analysis, BPMN process mapping, workflow optimisation and solution design.
+
+[Explore Project](https://github.com/vatsalsadhu10-maximus/customer-service-process-improvement)
+
+### 04 | Personal Professional Portfolio Website
+
+A responsive professional website showcasing my technical capabilities, professional experience, academic qualifications and practical projects.
+
+**Technologies:** HTML, CSS, JavaScript and GitHub Pages.
+
+**Status:** Published
+
+[Visit Live Website](https://vatsalsadhu10-maximus.github.io/vatsal-sadhu-portfolio/)
+
+---
+
+## 🔐 Cybersecurity Professional Development
+
+### CompTIA Security+ (SY0-701) Cert Prep by Infosec
+
+**Provider:** LinkedIn Learning  
+**Completed:** December 2026  
+**Duration:** 9 hours 57 minutes
+
+Skills covered:
+- Security Monitoring
+- Enterprise Security
+- Threat & Vulnerability Management
+
+This is a completed certification preparation course, not the official CompTIA Security+ certification.
+
+### Upcoming Practical Projects
+
+- Vulnerability assessment simulation
+- Network traffic analysis
+- Phishing investigation
+- SOC security monitoring
+- Security incident response
+- Security analytics dashboard
+
+---
+
+## 🎓 Education
 
 **Master of Business Analytics**  
 Kaplan Business School | 2022–2024
 
-## Professional Development
+---
+
+## 📚 Additional Professional Development
 
 - Power BI Data Visualisation
 - SQL Foundations
@@ -96,12 +184,28 @@ Kaplan Business School | 2022–2024
 - Data Analysis
 - Machine Learning Foundations
 
-## Connect With Me
+---
 
-I'm interested in opportunities to collaborate, learn and contribute to meaningful projects involving business analysis, data analytics and IT service delivery.
+## 🎯 Current Career Objectives
 
-**Location:** Launceston, Tasmania, Australia
+- Secure an IT Support, Service Desk or ICT position.
+- Strengthen infrastructure and networking capabilities.
+- Build a practical cybersecurity portfolio.
+- Prepare for the official CompTIA Security+ examination.
+- Develop practical, secure and data-driven technology solutions.
 
 ---
 
-*Building practical solutions through technology, data and business analysis.*
+## 🤝 Connect With Me
+
+I welcome professional connections, employment opportunities and technical collaborations.
+
+🌐 [Professional Website](https://vatsalsadhu10-maximus.github.io/vatsal-sadhu-portfolio/)
+
+💼 [LinkedIn](https://www.linkedin.com/in/vatsalsadhu/)
+
+💻 [GitHub](https://github.com/vatsalsadhu10-maximus)
+
+---
+
+*Continuous learning. Practical problem-solving. Secure technology.*
